@@ -1,0 +1,18 @@
+#BlueJ class context
+comment0.target=QueueAsMyLinkedList
+comment0.text=First\ in,\ first\ out\ queue\ built\ on\ MyLinkedList.
+comment1.params=
+comment1.target=QueueAsMyLinkedList()
+comment2.params=newElement
+comment2.target=void\ enqueue(java.lang.Object)
+comment3.params=element
+comment3.target=void\ addFront(java.lang.Object)
+comment4.params=
+comment4.target=java.lang.Object\ dequeue()
+comment5.params=
+comment5.target=int\ size()
+comment6.params=
+comment6.target=boolean\ isEmpty()
+comment7.params=
+comment7.target=java.lang.String\ toString()
+numComments=8

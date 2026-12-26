@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=StackAsMyLinkedList
+comment0.text=Last\ in,\ first\ out\ stack\ built\ on\ MyLinkedList.
+comment1.params=
+comment1.target=StackAsMyLinkedList()
+comment2.params=newElement
+comment2.target=void\ push(java.lang.Object)
+comment3.params=
+comment3.target=java.lang.Object\ pop()
+comment4.params=
+comment4.target=int\ size()
+comment5.params=
+comment5.target=boolean\ isEmpty()
+comment6.params=
+comment6.target=java.lang.String\ toString()
+numComments=7

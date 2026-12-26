@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=HospitalERSystem
+comment0.text=Manages\ the\ ER\:\ a\ queue\ of\ waiting\ patients\ and\ a\ stack\ of\ treatments.
+comment1.params=name\ isEmergency
+comment1.target=void\ admitPatient(java.lang.String,\ boolean)
+comment2.params=patient
+comment2.target=void\ addEmergency(Patient)
+comment3.params=
+comment3.target=void\ treatPatient()
+comment4.params=
+comment4.target=void\ undoTreatment()
+comment5.params=
+comment5.target=void\ displayStatus()
+numComments=6
